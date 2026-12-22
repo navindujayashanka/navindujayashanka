@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Navindu Jayashanka - Cyberpunk Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:05050A,45:7B2CBF,75:FF0055,100:00F7FF&height=180&section=header&text=NAVINDU%20JAYASHANKA&fontSize=42&fontColor=FFFFFF&animation=twinkling" width="100%" alt="Navindu Jayashanka - Cyberpunk Header"/>
 
 <br/>
 
@@ -80,25 +80,19 @@ I'm a software engineering student and technology enthusiast passionate about tu
 ### SYSTEM STATISTICS
 
 <table>
-<tr>
-<td width="50%" align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=navindujayashanka&show_icons=true&hide_border=true&bg_color=090A0F&title_color=FF0055&icon_color=00F7FF&text_color=FFFFFF&ring_color=7B2CBF&include_all_commits=true" width="100%" alt="GitHub Statistics"/>
-
-</td>
-<td width="50%" align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=navindujayashanka&layout=compact&hide_border=true&bg_color=090A0F&title_color=00F7FF&text_color=FFFFFF&langs_count=10" width="100%" alt="Top Languages"/>
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-
-<img src="https://streak-stats.demolab.com?user=navindujayashanka&hide_border=true&background=090A0F&ring=FF0055&fire=00F7FF&currStreakLabel=FF0055&sideLabels=00F7FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" width="100%" alt="GitHub Contribution Streak"/>
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=navindujayashanka&show_icons=true&hide_border=true&bg_color=090A0F&title_color=FF0055&icon_color=00F7FF&text_color=FFFFFF&ring_color=7B2CBF&include_all_commits=true" width="100%" alt="GitHub Statistics"/>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=navindujayashanka&layout=compact&hide_border=true&bg_color=090A0F&title_color=00F7FF&text_color=FFFFFF&langs_count=10" width="100%" alt="Top Languages"/>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://streak-stats.demolab.com?user=navindujayashanka&hide_border=true&background=090A0F&ring=FF0055&fire=00F7FF&currStreakLabel=FF0055&sideLabels=00F7FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" width="100%" alt="GitHub Contribution Streak"/>
+    </td>
+  </tr>
 </table>
 
 ### CONTRIBUTION ACTIVITY
@@ -140,7 +134,7 @@ I'm a software engineering student and technology enthusiast passionate about tu
 ### TECHNOLOGY MATRIX
 
 | DOMAIN | TECHNOLOGIES |
-|:---|:---|
+| :--- | :--- |
 | **Web & Backend** | PHP, MySQL, Node.js, Express.js, Jakarta EE, Servlets, JSP, Maven, GlassFish |
 | **Frontend** | HTML5, CSS3, JavaScript, TypeScript, Tailwind CSS, Bootstrap 5, Preline UI |
 | **Mobile & Desktop** | React Native, Expo, Tauri v2, Python, PyQt6, CustomTkinter, Flask |
@@ -161,7 +155,7 @@ I'm a software engineering student and technology enthusiast passionate about tu
 </div>
 
 | PROJECT | TECHNOLOGY | DESCRIPTION |
-|:---|:---|:---|
+| :--- | :--- | :--- |
 | **Swift Studios Platform** | Full-Stack Web | Software studio platform for digital products and services. |
 | **AlphaMaths LMS** | Web + ESP32 + RFID + Cloudflare D1 | Learning management platform integrating hardware-based RFID functionality with cloud data. |
 | **SkillHub Academy** | Java EE / HF2J | Educational platform built around Java enterprise technologies. |
