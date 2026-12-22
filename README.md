@@ -1,123 +1,282 @@
+<!--
+  NAVINDU JAYASHANKA
+  NEON // OBSIDIAN
+  GitHub Profile README
+-->
+
 <div align="center">
 
+<img src="assets/header.svg" width="100%" alt="Navindu Jayashanka - Cyberpunk Header"/>
+
+<br/>
+
 <a href="https://github.com/navindujayashanka">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05050A,50:7B2CBF,100:FF0055&height=210&section=header&text=NAVINDU%20JAYASHANKA&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=FULL-STACK%20%7C%20EMBEDDED%20%26%20IOT%20%7C%20SWIFT%20STUDIOS%20%7C%20NJ%20EDITZ&descAlignY=62&descSize=16" width="100%" alt="NAVINDU JAYASHANKA - FULL-STACK | EMBEDDED & IOT | SWIFT STUDIOS | NJ EDITZ" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2600&pause=900&color=FF0055&center=true&vCenter=true&width=850&lines=%3E+ENGINEERING+FULL-STACK+SYSTEMS...;%3E+ESP32+%2F+ESP8266+%2F+CLOUDFLARE+EDGE+IOT...;%3E+BUILDING+THE+FUTURE+WITH+SWIFT+STUDIOS...;%3E+NJ+EDITZ+%3A+MOTION+%2F+VELOCITY+%2F+3D...;%3E+CODE.+CREATE.+AUTOMATE.+REPEAT." alt="Developer Terminal Animation"/>
 </a>
 
-<br />
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=21&duration=2500&pause=850&color=00F7FF&background=05050A&center=true&vCenter=true&multiline=true&repeat=true&width=980&height=96&lines=%3E_+ARCHITECTING+FULL-STACK+WEB%2C+MOBILE+%26+TAURI+v2+SYSTEMS;%3E_+FLASHING+ESP32+%2F+ESP8266+EDGE+NODES+%2B+CLOUDFLARE+D1;%3E_+ENGINEERING+NJ+EDITZ+VELOCITY%2C+CAR+%26+3D+MOTION+FRAMES" alt="Typing Terminal Animation" />
-</a>
-
-<br />
+<br/>
 
 <a href="https://swiftstudio.ct.ws">
-  <img src="https://img.shields.io/badge/SWIFT_STUDIOS-LIVE-FF0055?style=for-the-badge&labelColor=05050A&logo=vercel&logoColor=00F7FF" alt="Swift Studios" />
+  <img src="https://img.shields.io/badge/SWIFT_STUDIOS-FF0055?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Swift Studios"/>
 </a>
 <a href="https://github.com/navindujayashanka">
-  <img src="https://img.shields.io/badge/GITHUB-navindujayashanka-00F7FF?style=for-the-badge&labelColor=05050A&logo=github&logoColor=FFFFFF" alt="GitHub Profile" />
+  <img src="https://img.shields.io/badge/GITHUB-090A0F?style=for-the-badge&logo=github&logoColor=00F7FF" alt="GitHub"/>
 </a>
-<img src="https://komarev.com/ghpvc/?username=navindujayashanka&label=PROFILE%20VIEWS&color=7B2CBF&style=for-the-badge" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=navindujayashanka&style=for-the-badge&color=7B2CBF&label=PROFILE+VIEWS" alt="Profile Views"/>
+
+<br/><br/>
+
+`[ SYSTEM ONLINE ]` &nbsp; `[ BUILDING WITHOUT LIMITS ]` &nbsp; `[ FUTURE LOADING ]`
 
 </div>
 
 ---
 
-## About Me
+## // 01 — ABOUT ME
 
-```text
-USER:  navindujayashanka // Full-Stack Engineer | Embedded & IoT Builder | NJ Editz
-EDU:   Java Institute (Kurunegala) [Software Engineering] | St. Thomas' College, Matale [Grade 10E]
-HQ:    Swift Studios (swiftstudio.ct.ws / swiftdev.kesug.com)
-LAB:   NJ Edits / NJ Editz (Car Edits, Anime Velocity, Motion Graphics, 3D)
+```yaml
+IDENTITY:
+  name: Navindu Jayashanka
+  alias: NJ
+  role: Developer | Creator | Tech Enthusiast
+  focus:
+    - Full-Stack Engineering
+    - Embedded Systems & IoT
+    - Desktop & Mobile Development
+    - Motion Graphics & 3D Animation
+
+ORGANIZATIONS:
+  software: Swift Studios
+  creative: NJ Editz
+
+CURRENT_MISSION:
+  - Engineering practical software solutions
+  - Connecting physical hardware with cloud systems
+  - Building automation and intelligent applications
+  - Creating cinematic digital experiences
+
+MINDSET:
+  THINK: SYSTEMS
+  BUILD: SOLUTIONS
+  CREATE: EXPERIENCES
 ```
 
-- **Academic & Engineering Track:** Software Engineering student at **Java Institute (Kurunegala)** and **Grade 10E** at **St. Thomas' College, Matale**.
-- **Swift Studios:** Building full-stack web, desktop, and mobile applications under **Swift Studios** (`https://swiftstudio.ct.ws` and mirror `https://swiftdev.kesug.com`).
-- **Robotics, Automation & Edge IoT:** Prototyping hardware and telemetry pipelines with **Arduino**, **ESP32**, **ESP8266**, **ESPHome**, and **Cloudflare Workers/D1**.
-- **NJ Edits / NJ Editz:** Producing car edits, anime velocity edits, motion graphics, and 3D animations.
+I'm a software engineering student and technology enthusiast passionate about turning ambitious ideas into functional digital products.
+
+- **Software Engineering:** Studying software engineering while developing practical programming and engineering skills.
+- **Swift Studios:** Building full-stack websites, desktop applications, and mobile apps.
+- **Embedded & IoT:** Experimenting with robotics, smart home automation, and connected devices using Arduino, ESP32, ESP8266, and ESPHome.
+- **Cloud & Edge:** Connecting hardware and applications using Cloudflare Workers and D1.
+- **NJ Editz:** Creating car edits, anime velocity edits, cinematic motion graphics, and 3D animations.
+
+**I don't just write code. I build systems, connect ideas, and create experiences.**
 
 ---
 
-## GitHub Stats & Telemetry
+## // 02 — GITHUB TELEMETRY
 
 <div align="center">
 
-| Stats Telemetry | Top Languages | Contribution Streak |
-| :---: | :---: | :---: |
-| <img src="https://github-readme-stats.vercel.app/api?username=navindujayashanka&show_icons=true&theme=transparent&bg_color=090A0F&title_color=FF0055&icon_color=00F7FF&text_color=E6EDF3&border_color=7B2CBF&hide_border=false" alt="GitHub Stats" /> | <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=navindujayashanka&layout=compact&theme=transparent&bg_color=090A0F&title_color=00F7FF&text_color=E6EDF3&border_color=FF0055&hide_border=false" alt="Top Languages" /> | <img src="https://streak-stats.demolab.com?user=navindujayashanka&theme=radical&background=090A0F&ring=FF0055&fire=00F7FF&currStreakLabel=00F7FF&sideNums=FFFFFF&currStreakNum=FF0055&border=7B2CBF" alt="GitHub Streak" /> |
+### SYSTEM STATISTICS
 
-<br />
+<table>
+<tr>
+<td width="50%" align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=navindujayashanka&bg_color=090A0F&color=00F7FF&line=FF0055&point=FFFFFF&area_color=7B2CBF&title_color=00F7FF&grid_color=1A1B2E&hide_border=false" width="100%" alt="Activity Graph" />
+<img src="https://github-readme-stats.vercel.app/api?username=navindujayashanka&show_icons=true&hide_border=true&bg_color=090A0F&title_color=FF0055&icon_color=00F7FF&text_color=FFFFFF&ring_color=7B2CBF&include_all_commits=true" width="100%" alt="GitHub Statistics"/>
 
-<br />
+</td>
+<td width="50%" align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/navindujayashanka/navindujayashanka/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/navindujayashanka/navindujayashanka/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/navindujayashanka/navindujayashanka/output/github-contribution-grid-snake-dark.svg" />
-</picture>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=navindujayashanka&layout=compact&hide_border=true&bg_color=090A0F&title_color=00F7FF&text_color=FFFFFF&langs_count=10" width="100%" alt="Top Languages"/>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+
+<img src="https://streak-stats.demolab.com?user=navindujayashanka&hide_border=true&background=090A0F&ring=FF0055&fire=00F7FF&currStreakLabel=FF0055&sideLabels=00F7FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" width="100%" alt="GitHub Contribution Streak"/>
+
+</td>
+</tr>
+</table>
+
+### CONTRIBUTION ACTIVITY
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=navindujayashanka&bg_color=090A0F&color=FFFFFF&line=FF0055&point=00F7FF&area=true&area_color=7B2CBF&hide_border=true&custom_title=CONTRIBUTION%20MATRIX" width="100%" alt="GitHub Activity Graph"/>
 
 </div>
 
 ---
 
-## Reach Me
+## // 03 — TECH STACK & IDEs
+
+### CORE TECHNOLOGIES
 
 <div align="center">
+
+**LANGUAGES & DEVELOPMENT**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,php,java,python,c,cpp&theme=dark" alt="Programming Languages"/>
+
+**WEB & BACKEND**
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mysql,tailwind,bootstrap,cloudflare&theme=dark" alt="Web Technologies"/>
+
+**MOBILE & DESKTOP**
+
+<img src="https://skillicons.dev/icons?i=react,typescript,tauri,python,qt&theme=dark" alt="Mobile and Desktop"/>
+
+**HARDWARE & EMBEDDED**
+
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,cpp,platformio&theme=dark" alt="Embedded Technologies"/>
+
+**DEVOPS, AUTOMATION & TOOLS**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,ubuntu,vscode,idea,pycharm,postman&theme=dark" alt="Development Tools"/>
+
+</div>
+
+### TECHNOLOGY MATRIX
+
+| DOMAIN | TECHNOLOGIES |
+|:---|:---|
+| **Web & Backend** | PHP, MySQL, Node.js, Express.js, Jakarta EE, Servlets, JSP, Maven, GlassFish |
+| **Frontend** | HTML5, CSS3, JavaScript, TypeScript, Tailwind CSS, Bootstrap 5, Preline UI |
+| **Mobile & Desktop** | React Native, Expo, Tauri v2, Python, PyQt6, CustomTkinter, Flask |
+| **Hardware & IoT** | Arduino, ESP32, ESP8266, ESPHome, RFID, Robotics, Home Automation |
+| **Cloud & Edge** | Cloudflare Workers, Cloudflare D1, REST APIs |
+| **Automation & Testing** | Selenium, TestNG, Playwright, OpenCV, MediaPipe |
+| **Infrastructure** | Docker, Ubuntu Server, CasaOS, Git, GitHub |
+| **IDEs & Editors** | VS Code, IntelliJ IDEA, PyCharm, Arduino IDE |
+
+---
+
+## // 04 — FEATURED PROJECTS
+
+<div align="center">
+
+`[ SELECTED BUILDS ]` &nbsp; `[ ENGINEERING PORTFOLIO ]`
+
+</div>
+
+| PROJECT | TECHNOLOGY | DESCRIPTION |
+|:---|:---|:---|
+| **Swift Studios Platform** | Full-Stack Web | Software studio platform for digital products and services. |
+| **AlphaMaths LMS** | Web + ESP32 + RFID + Cloudflare D1 | Learning management platform integrating hardware-based RFID functionality with cloud data. |
+| **SkillHub Academy** | Java EE / HF2J | Educational platform built around Java enterprise technologies. |
+| **Casa Manager** | Tauri v2 + React | Desktop-oriented server management and system control interface. |
+| **MOH Naula Inventory Prototype** | Web + Database | Inventory management prototype for tracking and organizing resources. |
+| **JustTalk** | React Native + Node.js + MySQL | Mobile communication application with a backend API and database. |
+
+---
+
+## // 05 — HARDWARE & IOT LAB
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,cpp,python,cloudflare,docker&theme=dark" alt="Hardware and Cloud Stack"/>
+
+</div>
+
+```text
+┌───────────────────────────────────────────────┐
+│              NJ // IOT LAB                    │
+├───────────────────────────────────────────────┤
+│                                               │
+│  HARDWARE       ESP32 / ESP8266 / Arduino     │
+│  AUTOMATION     ESPHome / Home Automation     │
+│  CONNECTIVITY   Wi-Fi / RFID / Sensors        │
+│  CLOUD          Cloudflare Workers / D1       │
+│  BACKEND        APIs / Data Processing        │
+│                                               │
+│  STATUS         EXPERIMENTING & BUILDING      │
+│                                               │
+└───────────────────────────────────────────────┘
+```
+
+I enjoy experimenting with connected hardware, smart environments, robotics, and cloud-integrated embedded systems.
+
+---
+
+## // 06 — CREATIVE DIVISION
+
+<div align="center">
+
+### NJ EDITZ // DIGITAL MOTION LAB
+
+`MOTION GRAPHICS` &nbsp; `CAR EDITS` &nbsp; `ANIME VELOCITY`
+
+`CINEMATIC EDITING` &nbsp; `3D ANIMATION` &nbsp; `VISUAL EFFECTS`
+
+</div>
+
+Beyond software engineering, I explore visual storytelling and digital creativity.
+
+- Automotive cinematic edits
+- Anime velocity edits
+- Motion graphics and transitions
+- 3D animation and visual experiments
+- Cinematic color grading
+
+**Different medium. Same mindset. Build something extraordinary.**
+
+---
+
+## // 07 — REACH ME
+
+<div align="center">
+
+### CONNECT TO THE NETWORK
 
 <a href="https://swiftstudio.ct.ws">
-  <img src="https://img.shields.io/badge/SWIFT_STUDIOS-swiftstudio.ct.ws-FF0055?style=for-the-badge&labelColor=05050A&logo=googlechrome&logoColor=00F7FF" alt="Swift Studios" />
+  <img src="https://img.shields.io/badge/SWIFT_STUDIOS-FF0055?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Swift Studios"/>
 </a>
+
 <a href="https://swiftdev.kesug.com">
-  <img src="https://img.shields.io/badge/SWIFTDEV_MIRROR-swiftdev.kesug.com-7B2CBF?style=for-the-badge&labelColor=05050A&logo=cloudflare&logoColor=FFFFFF" alt="SwiftDev Mirror" />
+  <img src="https://img.shields.io/badge/SWIFTDEV_MIRROR-7B2CBF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="SwiftDev"/>
 </a>
+
 <a href="https://github.com/navindujayashanka">
-  <img src="https://img.shields.io/badge/GITHUB-@navindujayashanka-00F7FF?style=for-the-badge&labelColor=05050A&logo=github&logoColor=05050A" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GITHUB_PROFILE-090A0F?style=for-the-badge&logo=github&logoColor=00F7FF" alt="GitHub"/>
 </a>
 
-</div>
+<br/><br/>
 
----
-
-## Tech Stack & IDEs
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=php,mysql,nodejs,express,java,maven,tailwind,bootstrap,ts,react,tauri,python,flask,docker,ubuntu,arduino,cloudflare,vscode,git,github,linux&theme=dark&perline=7" alt="Tech Stack Icons" />
+`STATUS: OPEN TO BUILDING GREAT THINGS`
 
 </div>
 
-<br />
-
-| Layer | Stack & Tooling |
-| :--- | :--- |
-| **Web & Backend** | PHP, MySQL, Node.js, Express, Jakarta EE, Servlets, JSP, Maven, GlassFish, Tailwind CSS, Bootstrap 5, Preline UI |
-| **Mobile & Desktop** | React Native, Expo, TypeScript, Tauri v2, Python, PyQt6, CustomTkinter, Flask |
-| **Hardware & Edge** | Arduino, ESP32, ESP8266, ESPHome, Cloudflare Workers, Cloudflare D1 |
-| **Automation & Ops** | Selenium, TestNG, Playwright, OpenCV, MediaPipe, Docker, Ubuntu Server, CasaOS |
-
 ---
 
-## Featured Projects
-
-| Project | Architecture | Summary |
-| :--- | :--- | :--- |
-| **Swift Studios Platform** | Full-Stack Web | Primary studio hub and deployment showcase (`swiftstudio.ct.ws` / `swiftdev.kesug.com`). |
-| **AlphaMaths LMS** | Web + ESP32 RFID + Cloudflare D1 | Learning management system with edge RFID attendance and D1 persistence. |
-| **SkillHub Academy** | Jakarta EE (HF2J) | Java EE academic platform using Servlets, JSP, Maven, and GlassFish. |
-| **Casa Manager** | Tauri v2 + React | Fast desktop control surface for CasaOS and self-hosted nodes. |
-| **MOH Naula Inventory Prototype** | Full-Stack Inventory System | Stock and supply tracking prototype for MOH Naula workflows. |
-| **JustTalk** | React Native + Node.js + MySQL | Cross-platform mobile messaging app backed by Node APIs and MySQL. |
-
----
+## // 08 — FINAL TRANSMISSION
 
 <div align="center">
 
-**Compile bold. Flash fast. Ship real systems. Edit without limits.**
+### THINK BEYOND THE LIMITS.
+### BUILD BEYOND EXPECTATIONS.
+### LEAVE SOMETHING THAT MATTERS.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:05050A,50:7B2CBF,100:FF0055&height=120&section=footer" width="100%" alt="Footer Wave" />
+<br/>
+
+```text
+[ SYSTEM MESSAGE ]
+
+Ideas become designs.
+Designs become systems.
+Systems become reality.
+
+> END OF TRANSMISSION_
+```
+
+**ENGINEERED BY NAVINDU JAYASHANKA**
+
+`NJ // SWIFT STUDIOS // NJ EDITZ`
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:05050A,45:7B2CBF,75:FF0055,100:00F7FF&height=120&section=footer" width="100%" alt="Neon Cyberpunk Footer"/>
 
 </div>
