@@ -11,14 +11,14 @@
 </div>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=navindu-jayashanka&color=blueviolet&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=navindujayashanka&color=blueviolet&style=for-the-badge" alt="Profile Views" />
   <a href="https://swiftstudio.ct.ws">
     <img src="https://img.shields.io/badge/Portfolio-Swift%20Studios-0A84FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Swift Studios" />
   </a>
 </p>
 
 <!-- Neon Animated Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
 ### About Me
 - **Navindu Jayashanka** — Software Engineering student at Java Institute (Kurunegala) & Grade 10E at St. Thomas' College, Matale.
@@ -29,37 +29,34 @@
 Welcome to my GitHub portfolio, where you'll find a collection of my projects showcasing my skills in software development and hardware tinkering. Let's empower ideas and turn concepts into working systems!
 
 <!-- Neon Animated Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
 ## GitHub Stats! 👨‍💻
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=navindu-jayashanka&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=navindu-jayashanka&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=navindujayashanka&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=navindujayashanka&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="170" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=navindu-jayashanka&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=navindujayashanka&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=navindu-jayashanka&theme=radical&no-frame=true&row=1&column=6" alt="Trophies" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=navindujayashanka&theme=react-dark&hide_border=true&area=true" alt="Activity Graph" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=navindu-jayashanka&theme=react-dark&hide_border=true&area=true" alt="Activity Graph" />
-</div>
-
-<!-- Animated Contribution Snake (Requires GitHub Action below) -->
+<!-- Uncomment this block AFTER you run the .github/workflows/snake.yml Action once:
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/navindu-jayashanka/navindu-jayashanka/output/github-contribution-grid-snake-dark.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/navindu-jayashanka/navindu-jayashanka/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/navindujayashanka/navindujayashanka/output/github-contribution-grid-snake-dark.svg">
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/navindujayashanka/navindujayashanka/output/github-contribution-grid-snake.svg">
   </picture>
 </div>
+-->
 
 <!-- Neon Animated Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
 ## Reach me! 💬
 
@@ -67,22 +64,21 @@ Welcome to my GitHub portfolio, where you'll find a collection of my projects sh
   <a href="https://swiftstudio.ct.ws">
     <img src="https://img.shields.io/badge/Website-swiftstudio.ct.ws-0A84FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://github.com/navindu-jayashanka">
-    <img src="https://img.shields.io/badge/GitHub-navindu--jayashanka-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:your-email@example.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="https://github.com/navindujayashanka">
+    <img src="https://img.shields.io/badge/GitHub-navindujayashanka-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </div>
 
 <!-- Neon Animated Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
 ## Tech-stack 💻
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=php,mysql,html,css,js,ts,tailwind,bootstrap,java,maven,react,nodejs,express,rust,python,flask,arduino,docker,linux,git,github,cloudflare&theme=dark" alt="Tech Stack" />
 </div>
+
+<br/>
 
 | Layer | Technologies |
 | :--- | :--- |
@@ -104,7 +100,7 @@ Welcome to my GitHub portfolio, where you'll find a collection of my projects sh
 </p>
 
 <!-- Neon Animated Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
 ## Featured Projects 📦
 
@@ -118,7 +114,7 @@ Welcome to my GitHub portfolio, where you'll find a collection of my projects sh
 | **JustTalk** | React Native, Expo, Node.js, MySQL | Cross-platform messaging app with OTP login, real-time chat, statuses, and call history. |
 
 <!-- Neon Animated Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
 ## Word from me! ✍️
 
