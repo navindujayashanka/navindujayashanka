@@ -1,80 +1,86 @@
-<!-- Animated Waving Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=210&section=header&text=Hey,%20it's%20Navindu!&fontSize=58&fontAlignY=38&animation=twinkling&desc=Full-Stack%20Developer%20%E2%80%A2%20IoT%20Builder%20%E2%80%A2%20Swift%20Studios&descAlignY=62&descSize=18" width="100%" alt="Header Banner" />
+
+<!-- AGGRESSIVE CYBER / NEON HEADER -->
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:05050A,45:1A0B2E,100:FF0055&height=230&section=header&text=NAVINDU%20JAYASHANKA&fontSize=52&fontAlignY=35&animation=twinkling&desc=FULL-STACK%20%7C%20EMBEDDED%20%26%20IOT%20%7C%20SWIFT%20STUDIOS%20%7C%20NJ%20EDITZ&descAlignY=64&descSize=16&stroke=00F7FF&strokeWidth=1" width="100%" alt="Navindu Jayashanka Header" />
+
+<!-- TYPING TERMINAL -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=21&pause=900&color=FF0055&background=090A0F&center=true&vCenter=true&multiline=false&repeat=true&width=720&lines=ROOT@NAVINDU:~#%20DEPLOYING%20FULL-STACK%20SYSTEMS;EDGE%20%26%20IOT%20%7C%20ESP32%20%2B%20CLOUDFLARE%20WORKERS;MOTION%20%26%20VELOCITY%20EDITS%20%7C%20NJ%20EDITZ;ZERO%20BLOAT.%20PURE%20EXECUTION." alt="Typing SVG" />
+</a>
+
+<br/>
+
+<!-- STATUS & BRAND BADGES -->
+<a href="https://swiftstudio.ct.ws">
+  <img src="https://img.shields.io/badge/STUDIO-SWIFT%20STUDIOS-FF0055?style=for-the-badge&logo=protonmail&logoColor=white&labelColor=090A0F" alt="Swift Studios" />
+</a>
+<a href="https://github.com/navindujayashanka">
+  <img src="https://img.shields.io/badge/GH-navindujayashanka-00F7FF?style=for-the-badge&logo=github&logoColor=090A0F&labelColor=090A0F" alt="GitHub" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=navindujayashanka&label=VIEWS&color=7B2CBF&style=for-the-badge" alt="Profile Views" />
+
 </div>
 
-<!-- Animated Typing Subtitle -->
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Full-Stack+Web,+Mobile+%26+Desktop+Developer;Arduino+%26+ESP32+IoT+Prototyper;Creator+of+Swift+Studios+%26+NJ+Editz;Always+shipping+clean+prototypes+%E2%9A%A1" alt="Typing SVG" />
-  </a>
-</div>
+<br/>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=navindujayashanka&color=blueviolet&style=for-the-badge" alt="Profile Views" />
-  <a href="https://swiftstudio.ct.ws">
-    <img src="https://img.shields.io/badge/Portfolio-Swift%20Studios-0A84FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Swift Studios" />
-  </a>
-</p>
+<!-- RAZOR / SCANLINE DIVIDER -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="6" alt="divider" />
 
-<!-- Neon Animated Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+## About Me
 
-### About Me
+```diff
++ SYSTEM ONLINE // NAVINDU JAYASHANKA (SWIFT STUDIOS / NJ EDITZ)
+```
+
 - **Navindu Jayashanka** — Software Engineering student at Java Institute (Kurunegala) & Grade 10E at St. Thomas' College, Matale.
 - 💻 Building full-stack web, desktop, and mobile applications under **Swift Studios** (`swiftstudio.ct.ws` / `swiftdev.kesug.com`).
 - ⚡ Prototyping robotics, home automation, and IoT systems with **Arduino, ESP32, ESP8266, ESPHome, and Cloudflare Workers/D1**.
 - 🎬 Creating car edits, anime velocity edits, motion graphics, and 3D animations under **NJ Edits / NJ Editz**.
 
-Welcome to my GitHub portfolio, where you'll find a collection of my projects showcasing my skills in software development and hardware tinkering. Let's empower ideas and turn concepts into working systems!
+> Welcome to my GitHub portfolio, where you'll find a collection of my projects showcasing my skills in software development and hardware tinkering. **Let's empower ideas and turn concepts into working systems!**
 
-<!-- Neon Animated Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+<br/>
 
 ## GitHub Stats! 👨‍💻
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=navindujayashanka&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=navindujayashanka&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="170" />
+
+| Core Telemetry | Language Breakdown |
+| :---: | :---: |
+| <img src="https://github-readme-stats.vercel.app/api?username=navindujayashanka&show_icons=true&theme=radical&bg_color=090A0F&title_color=00F7FF&icon_color=FF0055&text_color=E6EDF3&border_color=FF0055&hide_border=false" height="175" alt="GitHub Stats" /> | <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=navindujayashanka&layout=compact&theme=radical&bg_color=090A0F&title_color=00F7FF&text_color=E6EDF3&border_color=00F7FF&hide_border=false" height="175" alt="Top Languages" /> |
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=navindujayashanka&theme=radical&background=090A0F&ring=FF0055&fire=00F7FF&currStreakLabel=00F7FF&border=7B2CBF" width="88%" alt="GitHub Streak" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=navindujayashanka&bg_color=090A0F&color=00F7FF&line=FF0055&point=FFFFFF&area=true&area_color=FF0055&hide_border=true" width="100%" alt="Activity Graph" />
+
 </div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=navindujayashanka&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=navindujayashanka&theme=react-dark&hide_border=true&area=true" alt="Activity Graph" />
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/navindujayashanka/navindujayashanka/output/github-contribution-grid-snake-dark.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/navindujayashanka/navindujayashanka/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
--->
-
-<!-- Neon Animated Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+<br/>
 
 ## Reach me! 💬
 
 <div align="center">
   <a href="https://swiftstudio.ct.ws">
-    <img src="https://img.shields.io/badge/Website-swiftstudio.ct.ws-0A84FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/SWIFT%20STUDIOS-WEB%20PORTAL-FF0055?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=090A0F" alt="Swift Studios" />
+  </a>
+  <a href="https://swiftdev.kesug.com">
+    <img src="https://img.shields.io/badge/SWIFTDEV-MIRROR-00F7FF?style=for-the-badge&logo=vercel&logoColor=090A0F&labelColor=090A0F" alt="SwiftDev" />
   </a>
   <a href="https://github.com/navindujayashanka">
-    <img src="https://img.shields.io/badge/GitHub-navindujayashanka-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GITHUB-SOURCE%20CODE-7B2CBF?style=for-the-badge&logo=github&logoColor=white&labelColor=090A0F" alt="GitHub" />
   </a>
 </div>
 
-<!-- Neon Animated Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+<br/>
 
 ## Tech-stack 💻
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=php,mysql,html,css,js,ts,tailwind,bootstrap,java,maven,react,nodejs,express,rust,python,flask,arduino,docker,linux,git,github,cloudflare&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=php,mysql,html,css,js,ts,tailwind,bootstrap,java,maven,react,nodejs,express,rust,python,flask,arduino,docker,linux,git,github,cloudflare&theme=dark&perline=11" alt="Tech Stack Icons" />
 </div>
 
 <br/>
@@ -86,44 +92,43 @@ Welcome to my GitHub portfolio, where you'll find a collection of my projects sh
 | **Hardware & Edge** | Arduino, ESP32, ESP8266, ESPHome, Cloudflare Workers & D1, RFID / Sensors / Motor Drivers |
 | **Automation & Testing** | Selenium, TestNG, Playwright, OpenCV, MediaPipe, Docker, Ubuntu Server (CasaOS / Home Assistant) |
 
+<br/>
+
 ## IDEs & other tools 🛠️
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,idea,git,docker,pr,ae,blender&theme=dark" alt="IDEs and Tools" />
+  <img src="https://skillicons.dev/icons?i=vscode,idea,git,docker,pr,ae,blender&theme=dark" alt="IDEs & Tools" />
+  <br/><br/>
+  <img src="https://img.shields.io/badge/DAVINCI%20RESOLVE-COLOR%20%26%20FUSION-FF0055?style=flat-square&logo=davinciresolve&logoColor=white&labelColor=090A0F" alt="DaVinci Resolve" />
+  <img src="https://img.shields.io/badge/ANTIGRAVITY%20IDE-AGENTIC%20DEV-00F7FF?style=flat-square&logo=google&logoColor=090A0F&labelColor=090A0F" alt="Antigravity IDE" />
+  <img src="https://img.shields.io/badge/OLLAMA-LOCAL%20LLM-7B2CBF?style=flat-square&logo=ollama&logoColor=white&labelColor=090A0F" alt="Ollama" />
 </div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/DaVinci%20Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white" alt="DaVinci Resolve" />
-  <img src="https://img.shields.io/badge/Antigravity%20IDE-00F7FF?style=for-the-badge&logo=google&logoColor=black" alt="Antigravity IDE" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-</p>
-
-<!-- Neon Animated Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+<br/>
 
 ## Featured Projects 📦
 
-| Project | Stack | Description |
+| Project | Stack | Build Focus |
 | :--- | :--- | :--- |
-| **Swift Studios Platform** | PHP, MySQL, Tailwind CSS, Preline UI | Full-stack client/admin portal with project phase tracking, chat, invoicing, and E-Sign. |
-| **AlphaMaths LMS** | PHP, MySQL, ESP32, Cloudflare D1 | Learning management web portal paired with an automated ESP32 RFID attendance system. |
-| **SkillHub Academy (HF2J)** | Java, Jakarta EE, Servlets, JSP | Web Component Development application with Filters and `ServletContextListener`. |
-| **Casa Manager** | Tauri v2, React, Tailwind CSS | Native Windows desktop app for monitoring, SSH control, and LAN syncing a CasaOS Ubuntu server. |
-| **MOH Naula Inventory** | Desktop / Web + Excel Sync | Inventory management prototype featuring offline/online database sync. |
-| **JustTalk** | React Native, Expo, Node.js, MySQL | Cross-platform messaging app with OTP login, real-time chat, statuses, and call history. |
+| **Swift Studios Platform** | PHP, MySQL, Tailwind, Preline UI | Client/admin portal with phase tracking, live chat, invoicing & E-Sign. |
+| **AlphaMaths LMS** | PHP, MySQL, ESP32, Cloudflare D1 | Learning portal wired to automated RFID attendance on edge workers. |
+| **SkillHub Academy (HF2J)** | Java, Jakarta EE, Servlets, JSP | Enterprise web app with Filters & `ServletContextListener`. |
+| **Casa Manager** | Tauri v2, React, Tailwind CSS | Native Windows controller for SSH, monitoring & CasaOS LAN sync. |
+| **MOH Naula Inventory** | Desktop / Web + Excel Sync | Offline/online inventory sync architecture. |
+| **JustTalk** | React Native, Expo, Node, MySQL | Real-time messaging with OTP auth, statuses & call logs. |
 
-<!-- Neon Animated Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+<br/>
 
 ## Word from me! ✍️
 
-> Ship clean prototypes fast, test real edge cases, and keep building across both code and hardware.
+```text
+[NJ // LOCKED IN] -> Ship raw prototypes, stress-test every edge case, bridge silicon to software.
+```
 
 ## Support Me ❤️
 
-If you find my repositories, scripts, or builds useful, give a ⭐ to a repo, share feedback, or check out **Swift Studios** at [swiftstudio.ct.ws](https://swiftstudio.ct.ws).
+Star the repos, fork the builds, or launch a commission via **[Swift Studios](https://swiftstudio.ct.ws)**.
 
-<!-- Animated Footer Wave -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="Footer Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=shark&color=0:FF0055,50:1A0B2E,100:00F7FF&height=115&section=footer" width="100%" alt="Footer" />
 </div>
