@@ -46,7 +46,6 @@ Welcome to my GitHub portfolio, where you'll find a collection of my projects sh
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=navindujayashanka&theme=react-dark&hide_border=true&area=true" alt="Activity Graph" />
 </div>
 
-<!-- Uncomment this block AFTER you run the .github/workflows/snake.yml Action once:
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/navindujayashanka/navindujayashanka/output/github-contribution-grid-snake-dark.svg">
